@@ -1,5 +1,38 @@
 
 **Treinamento**
 
-[????]() <br>
-[????]() <br>
+2.2 - [Administração de Servidores Linux com Red Hat 8 / CentOS 8](https://www.udemy.com/course/administracao-servidores-linux-8-com-red-hat/)<br>
+
+2.3 - [Automating Administration Using Ansible on CentOS 8](https://www.udemy.com/course/automating-administration-using-ansible-on-centos-8/) <br>
+
+      LPI Linux Essentials Exame 010-150 (Certificação)
+
+2.4 - [Programação Shell Script - Automatizando Rotinas no Linux](https://www.udemy.com/programacao-shell-script/)
+
+3.1 - [SSH > Secure Shell - De cero a experto ](https://www.udemy.com/course/ssh-secure-shell-de-cero-a-experto/) <br>
+
+3.2 - [Curso completo de Linux Security! - Qualquer Distribuição](https://www.udemy.com/course/curso-completo-de-seguranca-em-servidores-linux/) <br>
+
+4 - [Curso Administrador de Redes Linux](https://www.udemy.com/administrador-de-redes-linux/)<br>
+
+5 - [Ferramentas Para SysAdmin & Administradores De Redes](https://www.udemy.com/ferramentasparasysadmin/)<br>
+
+     LPIC-I 101 Exame 101-400 (Etapa 1)
+
+6 - [Red Hat Enterprise Linux 7.2 / CentOS 7](https://www.udemy.com/red-hat-enterprise-linux-centos/)<br>
+
+7 - [Red Hat Enterprise Linux 8 ](https://www.udemy.com/red-hat-enterprise-linux-8/)<br>
+
+     LPIC-I 102 Exame 102-400 (Etapa 2)
+
+     Após realizar as duas últimas provas acima você obtém a certificação<br>
+     de Administrador de Sistemas Linux
+
+10  - [Curso preparatório para o RHCSA e RHCE V7](https://www.udemy.com/rhcsa-rhce/)<br>
+
+
+**Outros**
+
+1 - [Complete Linux Troubleshooting Course (Practical Examples)](https://www.udemy.com/course/linux-troubleshooting-course/) <br>
+2 - [SysAdmin Linux - 100% Terminal](https://www.udemy.com/course/sysadminlinux/) <br>
+3 - [Formação Engenheiro de Sistemas linux](https://www.linuxforce.com.br/curso-linux/curso-engenheiro-linux/) - [[Top]] <br>
