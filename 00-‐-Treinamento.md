@@ -1,6 +1,8 @@
 
 **Treinamento**
 
+Associado a [Linux CentOS](https://github.com/Wanderson304/Linux-CentOS/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+
 2.2 - [Administração de Servidores Linux com Red Hat 8 / CentOS 8](https://www.udemy.com/course/administracao-servidores-linux-8-com-red-hat/)<br>
 
 2.3 - [Automating Administration Using Ansible on CentOS 8](https://www.udemy.com/course/automating-administration-using-ansible-on-centos-8/) <br>
