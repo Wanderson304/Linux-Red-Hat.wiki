@@ -6,6 +6,6 @@
 
 **LPIC-I Administrador de Sistema**
 
-  Exame 101-400 - [Preparatório](https://www.udemy.com/curso-online-certificacao-linux-lpic1-comptia/)<br>
+  Exame 101-400 - [Preparatório](https://www.udemy.com/course/lpic-101//)<br>
   Exame 102-400 - [Preparatório](https://www.udemy.com/curso-online-certificacao-linux-lpic1-comptia/)<br>
 
