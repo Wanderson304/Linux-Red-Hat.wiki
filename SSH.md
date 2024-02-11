@@ -4,6 +4,5 @@
 
 **Outros**
 
-Comando abrir porta 22 no Widows via powershell: <br>
-
+**Comando abrir porta 22 no Widows via powershell:** <br>
 _netsh advfirewall firewall add rule name="Alloow_ssh" protocol=TCP dir=in localport=22 action=allow_
