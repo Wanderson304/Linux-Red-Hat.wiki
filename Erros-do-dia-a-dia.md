@@ -4,8 +4,8 @@
 [[Error:]] [Connection Refused”](https://kinsta.com/knowledgebase/ssh-connection-refused/) <br>
 [[Error:]] [Error: Failed to add the host to the list of know hosts](https://stackoverflow.com/questions/17668283/failed-to-add-the-host-to-the-list-of-know-hosts)<br>
 [[Error:]] [Failed to add the host to the list of know hosts](https://stackoverflow.com/questions/17668283/failed-to-add-the-host-to-the-list-of-know-hosts) <br>
-[Error:]] [How To Fix the Authenticity of Host Can’t Be Established (8 Methods)](https://kinsta.com/knowledgebase/the-authenticity-of-host-cant-be-established/) <br>
-[Error:]([ssh: The authenticity of host 'hostname' can't be established](https://stackoverflow.com/questions/3663895/ssh-the-authenticity-of-host-hostname-cant-be-established) - [[desbilitar a opção de validar a key]] <br>
+[[Error:]] [How To Fix the Authenticity of Host Can’t Be Established (8 Methods)](https://kinsta.com/knowledgebase/the-authenticity-of-host-cant-be-established/) <br>
+[[Error:]([ssh: The authenticity of host 'hostname' can't be established](https://stackoverflow.com/questions/3663895/ssh-the-authenticity-of-host-hostname-cant-be-established) - [[desbilitar a opção de validar a key]] <br>
 
 [[Configurações adicionais:]] 
 
