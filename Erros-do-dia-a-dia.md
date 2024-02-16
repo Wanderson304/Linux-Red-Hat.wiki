@@ -9,7 +9,7 @@
 
 [[Configurações adicionais:]] 
 
-Execute o comando: ssh -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no
+Execute o comando: ssh -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no <br>
 No arquivo /etc/ssh/ssh_config faça as seguintes alterações: <br>
  - liberará acessos a todos os hosts. deixando a linha Host *
  - StrictHostKeyChecking=no
