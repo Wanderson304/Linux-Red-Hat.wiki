@@ -6,4 +6,5 @@
 []() <br>
 **Outros**
 
-[????]() <br>
+Exibir interfaces de rede <br>
+_ifconfig -a_
