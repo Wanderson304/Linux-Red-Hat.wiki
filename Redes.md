@@ -12,3 +12,6 @@ _ifconfig -a_
 
 Reiniciar placa de rede <br>
 _systemctl restart NetworkManager_
+
+Exibir gateway de cada rede do computador <br>
+_netstat -nr_
