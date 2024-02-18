@@ -8,3 +8,6 @@
 
 Exibir interfaces de rede <br>
 _ifconfig -a_
+
+Reiniciar placa de rede <br>
+_systemctl restart NetworkManager_
