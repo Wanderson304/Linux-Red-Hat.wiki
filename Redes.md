@@ -3,9 +3,7 @@
 [Doc Networking](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/8/html-single/configuring_and_managing_networking/index) <br>
 
 [Configurando IP estático no CentOS 8 com NMTUI](https://wit-it.com.br/tech/2021/10/14/configurando-ip-estatico-no-centos-8-com-nmtui/) <br>
-[????]() <br>
-[????]() <br>
-
+[]() <br>
 **Outros**
 
 [????]() <br>
