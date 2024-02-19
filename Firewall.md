@@ -44,4 +44,4 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 **Erros**
 
 [Firewalld is not running [closed]](https://stackoverflow.com/questions/63085297/firewalld-is-not-running) <br>
-[CentOS 8 Disable Firewall](https://kinsta.com/knowledgebase/ssh-connection-refused/) <br>
+[CentOS 8 Disable Firewall](https://linuxhint.com/disable-firewall-centos-8/) <br>
