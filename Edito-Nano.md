@@ -1,3 +1,3 @@
 **Edito Nano**
 
-[Doc Editor nano]() <br>
+[Doc editor nano]() <br>
