@@ -41,6 +41,10 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 [How to Enable SSH on CentOS 8?](https://linuxhint.com/enable-ssh-on-centos-8/) <br>
 [Gerenciar serviço do Firewall](https://www.tecmint.com/start-stop-disable-enable-firewalld-iptables-firewall/) <br>
 
+**Portas**
+
+[How to Check and Show Open Ports list in Linux?](https://operavps.com/docs/check-open-ports-in-linux/) - [[TOP]]<br>
+
 **Erros**
 
 [Firewalld is not running [closed]](https://stackoverflow.com/questions/63085297/firewalld-is-not-running) <br>
