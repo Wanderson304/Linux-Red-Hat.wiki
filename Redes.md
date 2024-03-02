@@ -16,3 +16,6 @@ _systemctl restart NetworkManager_
 
 Exibir gateway de cada rede do computador <br>
 _netstat -nr_
+
+Exibir se uma determinada porta esta sendo usada <br>
+- netstat -nlp | grep [Port]
