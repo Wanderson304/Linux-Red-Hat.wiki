@@ -6,6 +6,8 @@
 
 **Comandos** <br>
 
-_Inciiar modo de edição: i_ <br>
-_Sair do modo edição: tecla esc_ <br>
-_Salvar alteração no arquivo: :w_ <br>
+Ativar o modo de edição: [[i]] <br>
+Sair do modo edição: [[tecla esc]] <br>
+Salvar alteração no arquivo: [[:w]] _Enter_ <br>
+Salvar alteração no arquivo e sair do editor: [[:wq!]] _Enter_ <br>
+Sair do editor sem salvar: [[:q!]] _Enter_ <br>
