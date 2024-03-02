@@ -44,6 +44,7 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 **Portas**
 
 [How to Check and Show Open Ports list in Linux?](https://operavps.com/docs/check-open-ports-in-linux/) - [[TOP]]<br>
+[Como digitalizar e encontrar todas as portas abertas com Nmap](https://phoenixnap.com/kb/nmap-scan-open-ports) <br>
 
 **Erros**
 
