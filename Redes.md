@@ -6,6 +6,12 @@
 [How to Restart Network Interface in Linux](https://www.cyberciti.biz/faq/linux-restart-network-interface/) <br>
 [Como saber o Gateway da rede usando o console no Linux](https://devblog.drall.com.br/como-saber-o-gateway-da-rede-usando-o-console-no-linux) <br>
 
+**SELinux**
+
+[An Introduction to SELinux Part 01](https://www.digitalocean.com/community/tutorials/an-introduction-to-selinux-on-centos-7-part-1-basic-concepts) <br>
+[An Introduction to SELinux Part 02](https://www.digitalocean.com/community/tutorials/an-introduction-to-selinux-on-centos-7-part-2-files-and-processes) <br>
+[An Introduction to SELinux Part 03](https://www.digitalocean.com/community/tutorials/an-introduction-to-selinux-on-centos-7-part-3-users) <br>
+
 **Outros**
 
 Exibir interfaces de rede <br>
