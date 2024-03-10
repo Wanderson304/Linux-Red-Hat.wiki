@@ -19,4 +19,6 @@ Recortar uma linha ou item selecionado: Aperte Y, depois de selecinar o texto de
 Inserir uma linha aperte "o"
 Colar item cópiado: posicione o curso onde deseja colar o texto e aperte [[p]] <BR>
 
+excluir uma linha: posicione o cursor na linha desejada, aperte a letra d, duas vezes.
+
 
