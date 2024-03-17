@@ -15,6 +15,7 @@ Selecionar linha ou texto: [[v]] _Enter_  (Em seguida use o as setas para seleci
 Copiar uma linha ou item selecionado: Aperte Y, depois de selecinar o texto desejado.
 Colar item cópiado: posicione o curso onde deseja colar o texto e aperte [[p]] <BR>
 Abrir modo pesquisar: [[/]] _Enter_  em seguida digitar sua pesquisa<br>
+Colar um texto sem perder a formatação de espaçamento: [[:set paste]] _Enter_ <br>
 
 Recortar uma linha ou item selecionado: Aperte Y, depois de selecinar o texto desejado. Aperte [[x]] <br>
 Inserir uma linha aperte "o"
