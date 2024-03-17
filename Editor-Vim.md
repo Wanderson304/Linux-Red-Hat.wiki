@@ -14,7 +14,7 @@ Sair do editor sem salvar: [[:q!]] _Enter_ <br>
 Selecionar linha ou texto: [[v]] _Enter_  (Em seguida use o as setas para selecionar<br>
 Copiar uma linha ou item selecionado: Aperte Y, depois de selecinar o texto desejado.
 Colar item cópiado: posicione o curso onde deseja colar o texto e aperte [[p]] <BR>
-Abrir modo pesquisar: [[:w]] _Enter_  em seguida digitar sua pesquisa<br>
+Abrir modo pesquisar: [[/]] _Enter_  em seguida digitar sua pesquisa<br>
 
 Recortar uma linha ou item selecionado: Aperte Y, depois de selecinar o texto desejado. Aperte [[x]] <br>
 Inserir uma linha aperte "o"
