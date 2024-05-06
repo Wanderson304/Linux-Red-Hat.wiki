@@ -9,6 +9,7 @@
 Ativar o modo de edição: [[i]] <br>
 Sair do modo edição: [[tecla esc]] <br>
 Salvar alteração no arquivo: [[:w]] _Enter_ <br>
+Salvar alteração no arquivo e sair do editor: [[:wq]] _Enter_ <br>
 Salvar alteração no arquivo e sair do editor: [[:wq!]] _Enter_ <br>
 Sair do editor sem salvar: [[:q!]] _Enter_ <br>
 Selecionar linha ou texto: [[v]] _Enter_  (Em seguida use o as setas para selecionar<br>
