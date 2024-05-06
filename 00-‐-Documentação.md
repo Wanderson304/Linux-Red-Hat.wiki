@@ -8,3 +8,7 @@
 [Product Documentation for Red Hat Enterprise Linux 9](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9) <br>
 [Definindo configurações básicas do sistema](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/index) <br>
 
+**Outros**
+
+[Criando aplicações C ou C](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/8/html/developing_c_and_cpp_applications_in_rhel_8/creating-c-or-c-applications) <br>
+
