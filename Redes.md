@@ -26,3 +26,6 @@ _netstat -nr_
 
 Exibir se uma determinada porta esta sendo usada <br>
 - netstat -nlp | grep [Port]
+
+Exibir as portas que estão sendo usadas <br>
+- netstat -tulpn | grep LISTEN 
