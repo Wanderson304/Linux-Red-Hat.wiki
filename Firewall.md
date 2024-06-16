@@ -50,3 +50,10 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 
 [Firewalld is not running [closed]](https://stackoverflow.com/questions/63085297/firewalld-is-not-running) <br>
 [CentOS 8 Disable Firewall](https://linuxhint.com/disable-firewall-centos-8/) <br>
+
+**???**
+
+
+[Como Desabilitar SELinux no CentOS 7](https://www.hostinger.com.br/tutoriais/desabilitar-selinux-centos-7) <br>
+
+
