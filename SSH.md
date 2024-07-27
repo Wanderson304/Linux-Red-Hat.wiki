@@ -13,4 +13,4 @@
 **Comando abrir porta 22 no Widows via powershell:** <br>
 _netsh advfirewall firewall add rule name="Alloow_ssh" protocol=TCP dir=in localport=22 action=allow_
 
-[Como limitar o acesso ssh no Windows](https://www.youtube.com/watch?v=4RKq2MINxq8) [[em 39:28]] <br>
+[Como limitar o acesso ssh no Windows](https://www.youtube.com/watch?v=4RKq2MINxq8) - [[em 39:28]] <br>
