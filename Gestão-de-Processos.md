@@ -15,7 +15,7 @@ Exbir os processos e o caminho dos arquivos em execução <br>
 
 **Outros**
 
-[????]() <br>
+[Comando Kill: Como Matar Processos no Linux](https://www.hostinger.com.br/tutoriais/comando-kill-linux) <br>
 
 
 
