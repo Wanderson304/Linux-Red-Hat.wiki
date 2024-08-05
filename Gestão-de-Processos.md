@@ -8,7 +8,7 @@
 **COmandos**
 
 Exbir os processos em execução <br>
-top
+- top
 
 Exbir os processos e o caminho dos arquivos em execução <br>
 - ps -ef
