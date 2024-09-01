@@ -5,7 +5,7 @@
 [Trabalhando com processos](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8464802#overview) <br>
 [Como Gerenciar e Listar Processos no Linux Usando os Comandos ps, top, htop e atop](https://www.hostinger.com.br/tutoriais/como-gerenciar-processos-no-linux-usando-linha-de-comando) <br>
 
-**COmandos**
+**Comandos**
 
 Exbir os processos em execução <br>
 - top
