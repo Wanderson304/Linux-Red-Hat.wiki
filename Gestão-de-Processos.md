@@ -14,7 +14,7 @@ Exbir os processos e o caminho dos arquivos em execução <br>
 - ps -ef
 
 Exbir os processos em modo arvore <br>
-ps -ef --forest
+- ps -ef --forest
 
 **Outros**
 
