@@ -17,7 +17,7 @@ Exbir os processos em modo arvore <br>
 - ps -ef --forest
 
 Exbir os processos em modo arvore <br>
-- ps -C NumeroProceso
+- ps -p NumeroProceso
 
 **Outros**
 
