@@ -16,8 +16,11 @@ Exbir os processos e o caminho dos arquivos em execução <br>
 Exbir os processos em modo arvore <br>
 - ps -ef --forest
 
-Exbir os processos em modo arvore <br>
+Exbir informações de um processo <br>
 - ps -p NumeroProceso
+
+Exbir informações de um processo com pid, cpu e memoria<br>
+- ps -p NumeroProceso -o pid,ppid,%cpu,%mem, command
 
 **Outros**
 
