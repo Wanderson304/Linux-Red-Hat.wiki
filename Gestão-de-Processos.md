@@ -16,6 +16,9 @@ Exbir os processos e o caminho dos arquivos em execução <br>
 Exbir os processos em modo arvore <br>
 - ps -ef --forest
 
+Exbir os processos em modo arvore <br>
+- ps -C NumeroProceso
+
 **Outros**
 
 [Comando Kill: Como Matar Processos no Linux](https://www.hostinger.com.br/tutoriais/comando-kill-linux) <br>
