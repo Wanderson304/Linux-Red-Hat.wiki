@@ -22,6 +22,9 @@ Exbir informações de um processo <br>
 Exbir informações de um processo com pid, cpu e memoria<br>
 - ps -p NumeroProceso -o pid,ppid,%cpu,%mem, command
 
+Matar um processo <br>
+- kill -STOP [NumeroProcesso]
+
 **Outros**
 
 [Comando Kill: Como Matar Processos no Linux](https://www.hostinger.com.br/tutoriais/comando-kill-linux) <br>
