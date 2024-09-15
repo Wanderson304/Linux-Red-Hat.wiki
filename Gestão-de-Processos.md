@@ -28,6 +28,15 @@ Matar um processo <br>
 Exibir os processos parados <br>
 - jobs
 
+Retomar/iniciar todos os processos parados <br>
+- fg
+
+Retomar/iniciar um processos em especifico <br>
+- fg NomedoProcesso
+
+Retomar/iniciar em Background um processos em especifico <br>
+- bg NomedoProcesso
+
 **Outros**
 
 [Comando Kill: Como Matar Processos no Linux](https://www.hostinger.com.br/tutoriais/comando-kill-linux) <br>
