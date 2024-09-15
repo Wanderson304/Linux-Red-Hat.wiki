@@ -20,7 +20,7 @@ Exbir informações de um processo <br>
 - ps -p NumeroProceso
 
 Exbir informações de um processo com pid, cpu e memoria<br>
-- ps -p NumeroProceso -o pid,ppid,%cpu,%mem, command
+- ps -p NumeroProceso -o pid,ppid,%cpu,%mem,command,stat
 
 Matar um processo <br>
 - kill -STOP [NumeroProcesso]
