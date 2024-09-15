@@ -35,7 +35,8 @@ Retomar/iniciar um processos em especifico <br>
 - fg NomedoProcesso
 
 Retomar/iniciar em Background um processos em especifico <br>
-- bg NomedoProcesso
+id do processo na lista, após execução do comando jobs <br>
+- bg IDdoProcesso
 
 **Outros**
 
