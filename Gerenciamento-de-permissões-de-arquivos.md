@@ -12,5 +12,5 @@
 
 **Outros**
 
-Exibir permissões dos arquivos <br>
-- ll 
+- Exibir permissões dos arquivos <br>
+ll 
