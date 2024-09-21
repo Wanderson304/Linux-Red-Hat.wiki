@@ -9,3 +9,8 @@
 **Descompactação de arquivos**
 
 [Utilizando BZIP2](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8467080#overview) <br>
+
+**Outros**
+
+Exibir permissões dos arquivos <br>
+- ll 
