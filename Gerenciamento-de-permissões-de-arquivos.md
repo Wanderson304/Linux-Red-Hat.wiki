@@ -13,4 +13,4 @@
 **Outros**
 
 - Exibir permissões dos arquivos <br>
-ll 
+ll ou ls -l 
