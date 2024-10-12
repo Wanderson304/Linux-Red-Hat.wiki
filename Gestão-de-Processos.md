@@ -1,13 +1,12 @@
 **Gestão de Processos**
 
 [Doc processos]() <br>
-[Sinais de kill](https://learn.microsoft.com/pt-br/training/modules/bash-introduction/5-exercise-terminate-process) <br>
-[Gerenciamento de processos no Bash](https://caiosantesso.dev/bash-gerenciamento-de-processos/) <br>
-[Como usar o ps, kill e nice para gerenciar processos no Linux](https://www.digitalocean.com/community/tutorials/how-to-use-ps-kill-and-nice-to-manage-processes-in-linux-pt) <br>
-
+[Doc Sinais de kill](https://learn.microsoft.com/pt-br/training/modules/bash-introduction/5-exercise-terminate-process) - [[IMPORTANTE]] <br>
 
 [Trabalhando com processos](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8464802#overview) <br>
 [Como Gerenciar e Listar Processos no Linux Usando os Comandos ps, top, htop e atop](https://www.hostinger.com.br/tutoriais/como-gerenciar-processos-no-linux-usando-linha-de-comando) <br>
+[Gerenciamento de processos no Bash](https://caiosantesso.dev/bash-gerenciamento-de-processos/) <br>
+[Como usar o ps, kill e nice para gerenciar processos no Linux](https://www.digitalocean.com/community/tutorials/how-to-use-ps-kill-and-nice-to-manage-processes-in-linux-pt) <br>
 
 **Comandos**
 
