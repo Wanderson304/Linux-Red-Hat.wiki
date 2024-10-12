@@ -29,7 +29,10 @@ Exbir informações de um processo com pid, cpu e memoria<br>
 - ps -p NumeroProceso -o pid,ppid,%cpu,%mem,command,stat
 
 Matar um processo <br>
-- kill -STOP [NumeroProcesso]
+- kill -STOP [ID_Processo] <br>
+ou <br>
+- kill -9 [ID_Processo]
+
 
 Exibir os processos parados <br>
 - jobs
