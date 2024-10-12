@@ -19,6 +19,9 @@ Exbir os processos em modo arvore <br>
 Exbir informações de um processo <br>
 - ps -p NumeroProceso
 
+Encerrar um processo <br>
+- ps -ef | grep [NomeDoProcesso]
+
 Exbir informações de um processo com pid, cpu e memoria<br>
 - ps -p NumeroProceso -o pid,ppid,%cpu,%mem,command,stat
 
