@@ -23,3 +23,6 @@ Exibir se uma determinada porta esta sendo usada <br>
 
 Exibir as portas que estão sendo usadas <br>
 - netstat -tulpn | grep LISTEN 
+
+Verificar se uma portas especifica está sendo usada<br>
+- netstat -an | grep :161
