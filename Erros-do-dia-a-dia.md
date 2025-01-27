@@ -7,6 +7,7 @@
 [[Error:]] - [How To Fix the Authenticity of Host Can’t Be Established - 8 Methods](https://kinsta.com/knowledgebase/the-authenticity-of-host-cant-be-established/) <br>
 [[Error:]]- [ssh: The authenticity of host 'hostname' can't be established](https://stackoverflow.com/questions/3663895/ssh-the-authenticity-of-host-hostname-cant-be-established) - [[desbilitar a opção de validar a key]] <br>
 [[Error:]] - [Resolva “Este sistema não está registrado em um servidor de direitos”](https://cloudspinx.com/solve-this-system-is-not-registered-with-an-entitlement-server/) <br>
+[[Error:]] - [Como corrigir SSH Client_loop: send disconnect: Broken pipe Error](https://www.tecmint.com/client_loop-send-disconnect-broken-pipe/) - desconta toda hora<br> 
 
 [[Configurações adicionais:]] 
 
