@@ -26,3 +26,6 @@ Exibir as portas que estão sendo usadas <br>
 
 Verificar se uma portas especifica está sendo usada<br>
 - netstat -an | grep :161
+
+Verificar programas ou serviços que estão aguardando Conexões <br>
+- ss -tnlp 
