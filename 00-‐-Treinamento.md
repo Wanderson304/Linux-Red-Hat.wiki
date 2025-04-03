@@ -11,10 +11,6 @@ Associado a [Linux CentOS](https://github.com/Wanderson304/Linux-CentOS/wiki/1.0
 
       LPI Linux Essentials Exame 010-150 (Certificação)
 
-2.4 - [Programação Shell Script - Automatizando Rotinas no Linux](https://www.udemy.com/programacao-shell-script/)
-
-3.1 - [SSH > Secure Shell - De cero a experto ](https://www.udemy.com/course/ssh-secure-shell-de-cero-a-experto/) <br>
-
 3.2 - [Curso completo de Linux Security! - Qualquer Distribuição](https://www.udemy.com/course/curso-completo-de-seguranca-em-servidores-linux/) <br>
 
 4 - [Curso Administrador de Redes Linux](https://www.udemy.com/administrador-de-redes-linux/)<br>
