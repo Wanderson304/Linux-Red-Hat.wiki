@@ -23,8 +23,6 @@ Associado a [Linux CentOS](https://github.com/Wanderson304/Linux-CentOS/wiki/1.0
 
      LPIC-I 101 Exame 101-400 (Etapa 1)
 
-6 - [Red Hat Enterprise Linux 7.2 / CentOS 7](https://www.udemy.com/red-hat-enterprise-linux-centos/)<br>
-
 7 - [Red Hat Enterprise Linux 8 ](https://www.udemy.com/red-hat-enterprise-linux-8/)<br>
 
      LPIC-I 102 Exame 102-400 (Etapa 2)
