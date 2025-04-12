@@ -24,11 +24,9 @@ Associado a [Linux CentOS](https://github.com/Wanderson304/Linux-CentOS/wiki/1.0
      Após realizar as duas últimas provas acima você obtém a certificação<br>
      de Administrador de Sistemas Linux
 
-10  - [Curso preparatório para o RHCSA e RHCE V7](https://www.udemy.com/rhcsa-rhce/)<br>
-
+8 - [Curso Linux Engineer](https://linuxforce.com.br/cursos-linux/curso-linux-engineer-certificacao-lpi-2/)<br>
 
 **Outros**
 
 1 - [Complete Linux Troubleshooting Course (Practical Examples)](https://www.udemy.com/course/linux-troubleshooting-course/) <br>
 2 - [SysAdmin Linux - 100% Terminal](https://www.udemy.com/course/sysadminlinux/) <br>
-3 - [Curso Linux Engineer](https://linuxforce.com.br/cursos-linux/curso-linux-engineer-certificacao-lpi-2/) - [[Top]] <br>
