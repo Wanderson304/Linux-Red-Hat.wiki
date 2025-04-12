@@ -18,13 +18,12 @@ Associado a [Linux CentOS](https://github.com/Wanderson304/Linux-CentOS/wiki/1.0
      LPIC-I 101 Exame 101-400 (Etapa 1)
 
 7 - [Red Hat Enterprise Linux 8 ](https://www.udemy.com/red-hat-enterprise-linux-8/)<br>
+8 - [Curso Linux Engineer](https://linuxforce.com.br/cursos-linux/curso-linux-engineer-certificacao-lpi-2/)<br>
 
      LPIC-I 102 Exame 102-400 (Etapa 2)
 
      Após realizar as duas últimas provas acima você obtém a certificação<br>
      de Administrador de Sistemas Linux
-
-8 - [Curso Linux Engineer](https://linuxforce.com.br/cursos-linux/curso-linux-engineer-certificacao-lpi-2/)<br>
 
 **Outros**
 
