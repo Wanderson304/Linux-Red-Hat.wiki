@@ -5,6 +5,7 @@ Associado a [Linux CentOS](https://github.com/Wanderson304/Linux-CentOS/wiki/1.0
 
 2.2 - [Administração de Servidores Linux com Red Hat 8 / CentOS 8](https://www.udemy.com/course/administracao-servidores-linux-8-com-red-hat/)<br>
 2.2 - [Firewall](https://github.com/Wanderson304/Linux-CentOS/wiki/Firewall/) <br>
+2.2 - [Segurança](https://github.com/Wanderson304/Linux-CentOS/wiki/Seguran%C3%A7a) <br>
 2.2 - [Curso Preparatório para Certificação RHCSA Red Hat Linux](https://www.udemy.com/course/preparatorio-para-certificacao-administrador-linux-red-hat/?couponCode=2021PM25) <br>
 
       LPI Linux Essentials Exame 010-150 (Certificação)
