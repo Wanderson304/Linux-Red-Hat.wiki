@@ -46,7 +46,7 @@ excluir uma linha: posicione o cursor na linha desejada, aperte a letra d, duas 
   -- Pressione v para entrar no modo exibição <br>
   -- Posicione o cursor na primeira letra da linha <br>
   -- Use as setas para baixo ou para cima para selecionar o texto desejado <br>
-  -- Em seguida aperte **yy** cópiar<br>
+  -- Em seguida aperte **numeros de linhas + yy** cópiar <br>
 
 - Colar uma ou mais linha <br>
   -- Aperte **P** após copiar um conteúdo <br>
