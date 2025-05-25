@@ -86,6 +86,9 @@ excluir uma linha: posicione o cursor na linha desejada, aperte a letra d, duas 
   -- Remover o números de linhas no terminal <br>
      :set nonumber <br>
 
+  -- Criar um novo arquivo sem sair do editor <br>
+     :sp nome_do_novo_arquivo
+
 
 Obs: Crie um arquivo ulx1 (vim ulx1) <br>
 
