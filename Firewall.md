@@ -5,6 +5,8 @@
 
 **Formação**
 
+[[Observação:]] O firewall do CentOS e Red hat padrão é o  firewalld
+
 1.1 - [Guia de iptables](https://www.hostgator.com.br/blog/guia-iptables/) <br>
 1.1 - [Configuração de Firewall Básica](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/6/html/security_guide/sect-security_guide-firewalls-basic_firewall_configuration) <br>
 1.1 - [Iptables - O Firewall do Linux](https://www.udemy.com/course/iptables-o-firewall-do-linux/) <br>
