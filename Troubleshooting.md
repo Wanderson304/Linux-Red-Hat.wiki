@@ -1,6 +1,7 @@
 **Troubleshooting**
 
 Associado a [Linux CentOS/Log](https://github.com/Wanderson304/Linux-CentOS/wiki/Log) <br>
+Associado a [Pastas e Arquivos](https://github.com/Wanderson304/Linux-CentOS/wiki/Gest%C3%A3o-de-Pastas-e-Arquivos) <br>
 
 **Log de erros**
 
