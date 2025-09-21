@@ -1,5 +1,6 @@
 **Troubleshooting**
-Associado a [Linux CentOS](https://github.com/Wanderson304/Linux-CentOS/wiki/Log) <br>
+
+Associado a [Linux CentOS/Log](https://github.com/Wanderson304/Linux-CentOS/wiki/Log) <br>
 
 **Log de erros**
 
