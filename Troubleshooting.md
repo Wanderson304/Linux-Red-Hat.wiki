@@ -8,3 +8,8 @@ Associado a [Linux CentOS](https://github.com/Wanderson304/Linux-CentOS/wiki/Log
 [Como Gerenciar e Listar Serviços no Linux](https://www.hostinger.com.br/tutoriais/listar-servicos-linux) <br>
 [Autoria de log de acesso no Linux](https://www.linkedin.com/pulse/autoria-de-log-acesso-linux-cl%C3%A1udio-fardin/?originalSubdomain=pt) <br>
 
+Exibir as 5 ultimas lnhas de um arquivo ou log <br>
+Exemplo 1: _tail -n 5 teste.txt_<br>
+Exemplo 2: _tail -f 5 /var/log/syslog _<br>
+Exemplo 2: _tail -f   /var/log/syslog _<br>
+
